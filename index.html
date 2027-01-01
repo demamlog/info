@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DemamLog : les annonces d'incident</title>
+<style>
+/* No script, no external resource. One page, edited by hand. */
+body { margin: 0; background: #F3ECE0; color: #2C221C; font: 1.125rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem; }
+h1 { font-size: 1.7rem; line-height: 1.2; }
+.annonce { background: #FBF8F2; border-inline-start: 5px solid #9E5338; padding: 1rem 1.25rem; margin-block: 1.5rem; }
+.annonce h2 { margin-top: 0; font-size: 1.25rem; }
+a { color: #9E5338; }
+footer { font-size: 1rem; border-top: 1px solid #D9CBB8; padding-top: 1rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>DemamLog : les annonces d'incident</h1>
+<p>Si un incident touche des données gardées sur le serveur de DemamLog, nous l'écrivons ici.</p>
+
+<!-- AT REST: keep this block. NEVER write "no incident" or "all is well": we may not know yet. -->
+<div class="annonce">
+<h2>Aucune annonce publiée</h2>
+<p>Dernière mise à jour de cette page : 1er janvier 2027.</p>
+</div>
+
+<!-- AN INCIDENT: replace the block above by this one, newest first. Fill every bracket, drop what is not true.
+<div class="annonce">
+<h2>Incident annoncé le [date], à [heure]</h2>
+<p><strong>Ce qui s'est passé :</strong> [une phrase].</p>
+<p><strong>Quand :</strong> [du … au … / au moins depuis le …]. Un premier signe nous est parvenu le [date].</p>
+<p><strong>Données concernées :</strong> [lesquelles].</p>
+<p><strong>Ce que nous avons fait :</strong> [...].</p>
+<p><strong>Ce que vous pouvez faire :</strong> [while a loss is not ruled out: Ne supprimez pas DemamLog, ne le réinitialisez pas, ne changez pas de téléphone.] [...].</p>
+<p><strong>Prochaine nouvelle :</strong> [date et heure].</p>
+</div>
+-->
+
+<p>Nous ne vous demandons jamais votre fichier de secours (le « kit ») ni sa phrase de passe.</p>
+<footer>
+<p>Nous écrire : <a href="mailto:contact@demamlog.com">contact@demamlog.com</a>. Nos réponses viennent de demamlog@gmail.com.</p>
+<p>Cette page est gardée hors de notre serveur, chez GitHub, pour rester lisible quand il est arrêté. GitHub enregistre l'adresse IP de ses visiteurs. Nous n'y déposons aucun cookie.</p>
+</footer>
+</main>
+</body>
+</html>
